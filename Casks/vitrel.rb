@@ -1,6 +1,6 @@
 cask "vitrel" do
-  version "0.4.24"
-  sha256 "d745eb06044083e2136081fc125985fb167d7876b50fece20b78ed5b8fc3c6d9"
+  version "0.4.25"
+  sha256 "ac8aaa147ab6f8cd7b4334788801c5e19454b95c755b3923def98002e6e01c6d"
 
   url "https://vitrel.app/download/Vitrel-#{version}.dmg"
   name "Vitrel"
